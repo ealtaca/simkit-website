@@ -3,6 +3,22 @@
     <channel>
         <title>SimKit</title>
         <item>
+            <title>1.8.3</title>
+            <pubDate>Mon, 28 Dec 2026 15:57:47 +0300</pubDate>
+            <link>https://ealtaca.github.io/simkit-website</link>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>1.8.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ealtaca/simkit-website/releases/download/v1.8.3/SimKit.dmg" length="64152937" type="application/octet-stream" sparkle:edSignature="S1eYx8DNpBsKAGeYs0EFo+tcdmaxvTkdrtsOXnq0jyTs59UCLgGIKJs7Y1kTMhHKpUdil7LJQY3ouTMWNJanAg=="/>
+            <description><![CDATA[<h2>SimKit 1.8.3</h2>
+<h3>New</h3>
+<ul>
+<li><b>Xcode setup not finished:</b> after an Xcode update, simulators can't be reached until Xcode installs its components. SimKit now says so in the panel and the menu bar, with a button that opens Xcode, instead of waiting on commands that never answer.</li>
+<li><b>Runtime not loaded:</b> when a downloaded simulator runtime didn't load and its simulators are missing, the menu bar names the runtime and offers the command that fixes it.</li>
+</ul>
+]]></description>
+        </item>
+        <item>
             <title>1.8.2</title>
             <pubDate>Thu, 26 Nov 2026 18:05:59 +0300</pubDate>
             <link>https://ealtaca.github.io/simkit-website</link>
@@ -47,29 +63,6 @@
 <li>Panel switches keep their colour when SimKit isn't the active app, and cut-off text now wraps.</li>
 <li>Icon-only buttons have names for VoiceOver and tooltips.</li>
 </ul>
-]]></description>
-        </item>
-        <item>
-            <title>1.8</title>
-            <pubDate>Mon, 16 Nov 2026 20:04:51 +0300</pubDate>
-            <link>https://ealtaca.github.io/simkit-website</link>
-            <sparkle:version>45</sparkle:version>
-            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ealtaca/simkit-website/releases/download/v1.8/SimKit.dmg" length="63873250" type="application/octet-stream" sparkle:edSignature="MA8suxRoTYubKylZNZlvnqDs5HJfGKsZYop1BuU8PRM7PmCdkSCpnOnsVO/6I24CJpqXpSvxF0dTjK5sUPHIAw=="/>
-            <description><![CDATA[<h2>SimKit 1.8</h2>
-<h3>New</h3>
-<ul>
-<li><b>Coding agents (MCP):</b> Claude Code, Cursor, Codex and other MCP clients can read captured requests, set mocks and drive the simulator through 91 tools. Turn it on in the Agents tab.</li>
-<li><b>Real devices:</b> pair an iPhone or iPad by a 6-digit code and see its traffic over Wi-Fi, encrypted.</li>
-<li><b>Performance tab:</b> frame rate, memory, CPU and main-thread hangs, with the code each hang was in.</li>
-<li><b>Network:</b> pause capture, Edit &amp; Resend, request origin, token history and Expire Token, bug reports, and insights for refresh storms and duplicate requests.</li>
-<li><b>Mocks:</b> fill a mock from a captured response, Would Match preview, Network Weather and scenario files.</li>
-<li><b>Monitor without the SDK:</b> SimKit can start a simulator app with the SDK loaded into it.</li>
-<li><b>Debug:</b> Snapshots that save and restore an app's data, Steps, the app's console and more.</li>
-<li><b>Also:</b> an accessibility audit, design diff, a map in Location, ⌘K, and Settings › General › Updates.</li>
-</ul>
-<p>Real devices, Performance and request origin need SimKit SDK 1.9.</p>
 ]]></description>
         </item>
     </channel>
