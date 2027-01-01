@@ -3,6 +3,30 @@
     <channel>
         <title>SimKit</title>
         <item>
+            <title>1.8.4</title>
+            <pubDate>Fri, 01 Jan 2027 11:31:11 +0300</pubDate>
+            <link>https://ealtaca.github.io/simkit-website</link>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>1.8.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ealtaca/simkit-website/releases/download/v1.8.4/SimKit.dmg" length="64446419" type="application/octet-stream" sparkle:edSignature="V86G70PWSbHPrv7Bpw16JTXaTm9WyqQX9RyrkLsIZeXIZ7sbiEGtTB49YYCQb6hU0ey3CBwk6eRNO3jl9KDQDA=="/>
+            <description><![CDATA[<h2>SimKit 1.8.4</h2>
+<h3>New</h3>
+<ul>
+<li><b>iPhone Duo:</b> screenshots and recordings work on the Duo. SimKit captures whichever of its two screens is lit, open or closed.</li>
+<li><b>iPhone 18 Pro and Pro Max:</b> captures come in a real bezel, in the three Pro colors.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>iPhone Air, iPhone 17, 17e, 15 and 15 Plus now get a bezel instead of a drawn frame.</li>
+<li>iPads with a home button (iPad 9th generation and older, iPad Air 3, iPad mini 5) were stretched into a newer iPad's bezel. They now get a frame of their own shape.</li>
+<li>The 11-inch iPad Pro (M4 and M5) takes its own, taller bezel.</li>
+<li>Picking a frame color a device's bezel doesn't come in no longer drops the bezel.</li>
+</ul>
+<p>Checked on every iPhone and iPad that iOS 26.5 to 27.3 can run.</p>
+]]></description>
+        </item>
+        <item>
             <title>1.8.3</title>
             <pubDate>Mon, 28 Dec 2026 15:57:47 +0300</pubDate>
             <link>https://ealtaca.github.io/simkit-website</link>
@@ -36,34 +60,6 @@
             <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/ealtaca/simkit-website/releases/download/v1.8.2-beta.1/SimKit.dmg" length="64726541" type="application/octet-stream" sparkle:edSignature="VmVzTIPGhx1vLl1PvSoO1IvFpQMsm9fDk9Cy+J+Q7grpRqKGm1G3NSEbu1IITmAG3hTWsMl7tgcNy7gihmaUBQ=="/>
-        </item>
-        <item>
-            <title>1.8.1</title>
-            <pubDate>Tue, 17 Nov 2026 15:58:20 +0300</pubDate>
-            <link>https://ealtaca.github.io/simkit-website</link>
-            <sparkle:version>46</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ealtaca/simkit-website/releases/download/v1.8.1/SimKit.dmg" length="64172213" type="application/octet-stream" sparkle:edSignature="RmZkYePEzltLcwiuglt05zcNe57YfTQ92wtueJKXrky+DP8hjq3PHePuRZbgfELrkFu6lZb7WF9DTAxZKn2QBQ=="/>
-            <description><![CDATA[<h2>SimKit 1.8.1</h2>
-<h3>New for coding agents (MCP)</h3>
-<ul>
-<li><b>Mock folders:</b> agents can put mocks in folders, rename folders and set their order with organize_mocks, the user's mocks included. Nothing but the folder changes, and the reply says which mocks now win a match.</li>
-<li><b>Mocks from real traffic:</b> set_mock can start from a captured request.</li>
-<li><b>App state and screen:</b> get_app_state tells whether an app is running or how it crashed; get_screen_elements reads the screen's elements through the SDK; get_permissions reads an app's permissions.</li>
-<li><b>Simulator:</b> set_time_zone, restart_simulator, slow animations, a custom status bar (time, battery, bars, carrier), GPX routes, and send_memory_warning and get_clipboard on simulators.</li>
-<li><b>Network:</b> save_contract and delete_contract, set_capture_paused, and custom download and upload speeds in set_network_conditions.</li>
-<li><b>Debugging:</b> relaunch_app can wait for a debugger and returns the process id.</li>
-</ul>
-<p>SimKit now has 100 tools for agents.</p>
-<h3>Fixes</h3>
-<ul>
-<li>Deleting a saved notification, deep link, UserDefaults key, keychain item or cookie now asks first.</li>
-<li>Tabs that need a simulator say so instead of acting on none.</li>
-<li>Panel switches keep their colour when SimKit isn't the active app, and cut-off text now wraps.</li>
-<li>Icon-only buttons have names for VoiceOver and tooltips.</li>
-</ul>
-]]></description>
         </item>
     </channel>
 </rss>
